@@ -1,4 +1,4 @@
-BRUMA COFFE
+BRUMA COFFEE
 
 Responsive landing pages developed using HTML and CSS. Featuring modern layouts with Flexbox and mobile-first optimization via Media Queries.
 
