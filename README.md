@@ -39,4 +39,5 @@ HTML5 · CSS3
 
 ## Credits
 
-Photos from [Unsplash](https://unsplash.com).
+Photos from [Pexels](https://www.pexels.com).
+Photos from [Pixabay](https://www.pixabay.com).
