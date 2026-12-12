@@ -7,13 +7,13 @@ Responsive landing page for a specialty coffee shop, designed and built with HTM
 
 ## Desktop preview
 
-<img width="1181" alt="Reference image desktop 1" src="https://github.com/user-attachments/assets/ef112f6a-03f4-4bee-8150-2401d01d33cb" />
-<img width="1183" alt="Reference image desktop 2" src="https://github.com/user-attachments/assets/e3a7918e-fba5-458c-b0c9-335dbb9a4315" />
+<img width="1181" alt="Coffee desktop view: hero and navigation" src="https://github.com/user-attachments/assets/ef112f6a-03f4-4bee-8150-2401d01d33cb" />
+<img width="1183" alt="Coffee desktop view: categories and products" src="https://github.com/user-attachments/assets/e3a7918e-fba5-458c-b0c9-335dbb9a4315" />
 
 
 ## Mobile preview
 
-<img width="385" height="719" alt="Reference image mobile" src="https://github.com/user-attachments/assets/687c4257-8d65-4e35-aa61-f1e43d00ae18" />
+<img width="385" height="719" alt="Coffee mobile view" src="https://github.com/user-attachments/assets/687c4257-8d65-4e35-aa61-f1e43d00ae18" />
 
 
 ## About the project
