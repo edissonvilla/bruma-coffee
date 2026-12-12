@@ -4,14 +4,14 @@ Responsive landing page for a specialty coffee shop, designed and built with HTM
 
 🔗 **Live demo:** [edissonvilla.github.io/bruma-coffee](https://edissonvilla.github.io/bruma-coffee/)
 
-## Preview
 
-Desktop preview
+## Desktop preview
 
-<img width="1181" height="703" alt="Captura de pantalla 2026-12-11 a la(s) 8 12 05 p m" src="https://github.com/user-attachments/assets/ef112f6a-03f4-4bee-8150-2401d01d33cb" />
-<img width="1183" height="700" alt="Captura de pantalla 2026-12-11 a la(s) 8 12 52 p m" src="https://github.com/user-attachments/assets/e3a7918e-fba5-458c-b0c9-335dbb9a4315" />
+<img width="1181" alt="Captura de pantalla 2026-12-11 a la(s) 8 12 05 p m" src="https://github.com/user-attachments/assets/ef112f6a-03f4-4bee-8150-2401d01d33cb" />
+<img width="1183" alt="Captura de pantalla 2026-12-11 a la(s) 8 12 52 p m" src="https://github.com/user-attachments/assets/e3a7918e-fba5-458c-b0c9-335dbb9a4315" />
 
-Mobile preview
+
+## Mobile preview
 
 <img width="385" height="719" alt="Captura de pantalla 2026-12-11 a la(s) 8 24 17 p m" src="https://github.com/user-attachments/assets/687c4257-8d65-4e35-aa61-f1e43d00ae18" />
 
